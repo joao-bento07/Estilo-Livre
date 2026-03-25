@@ -1,0 +1,20 @@
+/* Banner */
+.banner {
+    background: url('../img/banner.jpg') no-repeat center center/cover;
+    height: 90vh;
+}
+
+/* Ajuste do carousel */
+.carousel-item {
+    min-height: 150px;
+}
+
+/* Texto do banner */
+.banner h1 {
+    font-weight: bold;
+}
+
+/* Espaçamento geral */
+section {
+    scroll-margin-top: 80px;
+}
